@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://axelbase.github.io/regex-explanation-gen/sitemap.hash-switcher
+Sitemap: https://hash-switcher.vercel.app/sitemap.xml
